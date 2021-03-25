@@ -8,8 +8,7 @@
 * Development:
     * Setting up the enviroment
         * Standalone setup
-        * Setup with addons
-        * Setting up for building custom addons
+        * [Setup with Addons (MultiProject)](https://github.com/CodenameRevy/AdditionalBars/wiki/Setting-Up#setup-with-addons-multiproject)
     * Translating
 * Requesting features
 * Features
