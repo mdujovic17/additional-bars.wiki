@@ -9,7 +9,7 @@
     * [Setting up the development enviroment](https://github.com/CodenameRevy/AdditionalBars/wiki/Setting-Up#setting-up-development-enviroment)
         * [Standalone setup](https://github.com/CodenameRevy/AdditionalBars/wiki/Setting-Up#standalone-setup)
         * [Setup with Addons (MultiProject)](https://github.com/CodenameRevy/AdditionalBars/wiki/Setting-Up#setup-with-addons-multiproject)
-    * Translating
+    * [Translating](https://github.com/CodenameRevy/AdditionalBars/wiki/Translating#translating-additional-bars)
 * Requesting features
 * Features
     * Blocks and Items
