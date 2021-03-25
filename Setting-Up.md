@@ -1,11 +1,15 @@
 <h1 align="center">Setting up development enviroment</h1>
 <p>Additional Bars can be set up for standalone, or multiproject development. Multiproject development usesa fork of <a href="https://github.com/McJtyMods/MultiWorkspace">MultiWorkspace</a> by <a href="https://github.com/McJty">McJty</a>. Here will be explained how to set up the project locally for development.</p>
 
-### Standalone setup
+<hr>
+
+## Standalone setup
 
 To set up Additional Bars, all you have to do is clone the repository. If you want to clone a specific branch, you have to add ```-b name_of_the_branch``` before the git link. For now, only the ```master``` and ```1.16``` branches are available, while ```1.16``` being primary.
 
-### Setup with addons (MultiProject)
+<hr>
+
+## Setup with addons (MultiProject)
 
 To setup Additional Bars for working with multiple projects, I recommend to use my fork of <a href="https://github.com/CodenameRevy/MultiWorkspace">MultiWorkspace</a>, because I've set it up for working with Additional Bars and it's addons.
 
