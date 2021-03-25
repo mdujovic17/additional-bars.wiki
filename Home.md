@@ -1,5 +1,6 @@
 <p align="center"><img src="https://i.imgur.com/HxaytYr.png" align="center" width=920px></img></p>
-## Welcome to the AdditionalBars wiki!
+
+<h1 align="center">Welcome to the AdditionalBars wiki!</h1>
 <p>Additional Bars is a mod that attempts to add various other types of Bars blocks to the game. This modification contains various types and families of blocks, such as crossed and horizontal types.</p>
 <p>This mod's primary objective is to add more options and variety to blocks choices when building.</p>
 
