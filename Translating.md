@@ -1,4 +1,5 @@
 <h1 align="center">Translating Additional Bars</h1>
+
 If you wish to translate this mod, you should clone the AdditionalBars git, add your translated .json file to ```src/main/resources/assets/additionalbars/lang/```, push changes and submit a Pull request.
 name of the .json file needs to follow language locale code that you can find on <a href="https://minecraft.fandom.com/wiki/Language">Official Minecraft Wiki</a>.
 
