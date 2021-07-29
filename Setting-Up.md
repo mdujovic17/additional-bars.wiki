@@ -3,7 +3,7 @@
 
 ## Standalone setup
 
-To set up Additional Bars, all you have to do is clone the repository. If you want to clone a specific branch, you have to add ```-b name_of_the_branch``` before the git link. For now, only the ```master``` and ```1.16``` branches are available, while ```1.16``` being primary.
+To set up Additional Bars, all you have to do is clone the repository. If you want to clone a specific branch, you have to add ```-b name_of_the_branch``` before the git link.
 
 ## Setup with addons (MultiProject)
 
@@ -12,7 +12,7 @@ To setup Additional Bars for working with multiple projects, I recommend to use 
 First, you have to clone the MultiWorkspace repo, and then inside ```MultiWorkspace``` folder, clone ```AdditionalBars``` and the rest of addons you want to use. Then, open the ```workspace``` folder, and edit ```build.gradle``` that's inside that folder. To ```dependencies```, add ```implementation project(":ProjectName")``` for every project that is cloned in the root of MultiWorkspace, where ProjectName is the vendor name of the project (for example: ```implementation project(":AdditionalBars")```). Then, in IntelliJ IDEA, import the blank ```build.gradle``` at the root of ```MultiWorkspace``` as project. Hierarchy should be something like this:
 
 ```
-MultiWorkspace (Named 1.16)
+MultiWorkspace
 │
 ├───AdditionalBars
 │   ├───gradle/
